@@ -1,17 +1,67 @@
-<!-- HEADER BANNER (SELF-HOSTED SVG) -->
-<div align="center">
-  <img src="./banner.svg" width="100%" alt="Nguyen Dinh Bao Tan - Data Science & Data Warehousing" />
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#112240" />
+      <stop offset="100%" stop-color="#0a192f" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64ffda" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#64ffda" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#64ffda" stop-opacity="0.1" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#64ffda" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
 
-  <br/><br/>
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 44px;
+      font-weight: 800;
+      fill: #ccd6f6;
+      letter-spacing: 0.5px;
+    }
+    .subtitle {
+      font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+      font-size: 18px;
+      font-weight: 600;
+      fill: #64ffda;
+    }
+    .meta {
+      font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+      font-size: 14px;
+      fill: #8892b0;
+    }
+    .pulse {
+      animation: pulseAnim 2.5s infinite ease-in-out;
+    }
+    .scanline {
+      animation: scanAnim 4s infinite linear;
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes scanAnim {
+      0% { transform: translateX(-1200px); }
+      100% { transform: translateX(1200px); }
+    }
+  </style>
 
-  <!-- SOCIAL & ACTION BADGES -->
-  <a href="https://www.linkedin.com/in/t%E1%BA%A5n-nguy%E1%BB%85n-%C4%91%C3%ACnh-b%E1%BA%A3o-a929b5323/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/SimplyTanas?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-Explore_Repos-112240?style=for-the-badge&logo=github&logoColor=64ffda" />
-  </a>
-  <a href="https://github.com/SimplyTanas">
-    <img src="https://img.shields.io/github/followers/simplytanas?label=Followers&style=for-the-badge&logo=github&color=090d16&logoColor=64ffda" />
-  </a>
-</div>
+  <rect width="1200" height="240" rx="14" fill="url(#bgGrad)" />
+  <rect width="1200" height="240" rx="14" fill="url(#grid)" />
+  <rect x="1" y="1" width="1198" height="238" rx="13" stroke="#64ffda" stroke-opacity="0.25" stroke-width="1.5" />
+
+  <rect class="scanline" x="0" y="0" width="1200" height="3" fill="url(#accentGrad)" />
+
+  <circle cx="90" cy="55" r="4" fill="#64ffda" class="pulse" />
+  <circle cx="110" cy="55" r="4" fill="#8892b0" opacity="0.5" />
+  <circle cx="130" cy="55" r="4" fill="#8892b0" opacity="0.3" />
+  <text x="150" y="60" class="meta">~/tanas_dw/profile.sql — [CONNECTED]</text>
+
+  <text x="600" y="122" text-anchor="middle" class="title">Nguyen Dinh Bao Tan</text>
+  <text x="600" y="162" text-anchor="middle" class="subtitle">@SimplyTanas  •  Data Science &amp; Data Warehousing</text>
+  <text x="600" y="196" text-anchor="middle" class="meta">SQL Server  |  SSIS &amp; SSAS  |  ETL Pipelines  |  Python &amp; ML  |  HUIT</text>
+</svg>
