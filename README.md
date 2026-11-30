@@ -1,38 +1,46 @@
-<h2> Hi, I'm Nguyen Dinh Bao Tan(SimplyTanas)! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/ieyl9zmCjO4b4t6qoY/giphy.gif" width="230">
-<p><em>Data Science at <a href="https://huit.edu.vn/">HCMC University of Industry and Trade</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"> 
-</em></p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200§ion=header&text=Nguyen%20Dinh%20Bao%20Tan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Data%20Engineering%20%7C%20Data%20Warehouse&descAlignY=60&descSize=16" width="100%" />
+</div>
 
-[![Linkedin: Nguyễn Đình Bảo Tấn](https://img.shields.io/badge/-NguyenDinhBaoTan-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/t%E1%BA%A5n-nguy%E1%BB%85n-%C4%91%C3%ACnh-b%E1%BA%A3o-a929b5323/)](https://www.linkedin.com/in/t%E1%BA%A5n-nguy%E1%BB%85n-%C4%91%C3%ACnh-b%E1%BA%A3o-a929b5323/)
-[![GitHub SimplyTanas](https://img.shields.io/github/followers/simplytanas?label=follow&style=social)](https://github.com/SimplyTanas)
+<p align="center">
+  <a href="https://www.linkedin.com/in/t%E1%BA%A5n-nguy%E1%BB%85n-%C4%91%C3%ACnh-b%E1%BA%A3o-a929b5323/">
+    <img src="https://img.shields.io/badge/LinkedIn-Nguyen%20Dinh%20Bao%20Tan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/SimplyTanas">
+    <img src="https://img.shields.io/github/followers/simplytanas?label=Follow%20%40SimplyTanas&style=for-the-badge&logo=github&color=181717" />
+  </a>
+</p>
 
+<img align="right" src="https://media.giphy.com/media/ieyl9zmCjO4b4t6qoY/giphy.gif" width="240" alt="Data Science Gif" />
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+### 📊 Executive Summary
 
-```python
-Tan = {
-    "name": "Nguyen Dinh Bao Tan",
-    "pronouns": ["he", "him"],
-    #proficiency level on a 5-point scale#
-    "languages": {
-        "Python": 4/5,
-        "C": 5/5,
-        "C++": 4/5,
-        "C#": 4/5,
-        "R": 3/5,
-        "Ruby, Java, Scala, Julia, JavaScript,...": "In progress"
-    },
-    "tools": {
-        "Docker": 3/5, 
-        "SQL": 5/5, 
-        "SSIS": 5/5,
-        "SSAS": 5/5,
-        "NoSQL, PowerBL,...": "In progress"
-    }
-    "technologies": "Data warehouse"
-}
-```
+- 🎓 **Major:** Data Science @ [HCMC University of Industry and Trade (HUIT)](https://huit.edu.vn/)
+- 🏗️ **Core Focus:** Data Warehousing, ETL Pipelines, BI Analytics & Applied Data Science.
+- 💡 **Data Philosophy:** *"Without data, you're just another person with an opinion."*
+- 🤝 **Status:** Open to data projects, research collaborations, and networking!
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+<br clear="right"/>
 
 ---
+
+### 🧬 Metadata & Profile Schema (`profile.py`)
+
+```python
+class DataProfile:
+    def __init__(self):
+        self.name = "Nguyen Dinh Bao Tan"
+        self.alias = "SimplyTanas"
+        self.pronouns = ["he", "him"]
+        self.education = "HCMC University of Industry and Trade (HUIT)"
+        self.domain_focus = ["Data Warehouse", "ETL / ELT", "Data Analytics"]
+        
+        self.tech_stack = {
+            "core_languages": ["SQL", "Python", "C", "C++", "C#", "R"],
+            "bi_and_etl": ["SSIS", "SSAS", "Power BI"],
+            "infrastructure": ["Docker"],
+            "exploring_pipeline": ["NoSQL", "Scala", "Julia", "Java", "Ruby", "JavaScript"]
+        }
+
+    def connect(self) -> str:
+        return "Always happy to talk about data, pipelines, and tech. Say hi! 👋"
