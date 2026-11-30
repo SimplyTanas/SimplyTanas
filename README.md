@@ -19,13 +19,15 @@ Tan = {
         "C": 5/5,
         "C++": 4/5,
         "C#": 4/5,
+        "R": 3/5,
         "Ruby, Java, Scala, Julia, JavaScript,...": "In progress"
     },
     "tools": {
         "Docker": 3/5, 
         "SQL": 5/5, 
-        "SSIS": 4/5,
-        "NoSQL, SSAS, PowerBL,...": "In progress"
+        "SSIS": 5/5,
+        "SSAS": 5/5,
+        "NoSQL, PowerBL,...": "In progress"
     }
     "technologies": "Data warehouse"
 }
